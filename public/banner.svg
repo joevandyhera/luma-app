@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" fill="none">
+  <rect width="1280" height="640" rx="32" fill="#070B14"/>
+  <rect x="32" y="32" width="1216" height="576" rx="24" stroke="#1E293B" stroke-width="4"/>
+  <g transform="translate(136, 170)">
+    <rect width="140" height="140" rx="36" fill="#111827" stroke="#38BDF8" stroke-width="6"/>
+    <circle cx="70" cy="70" r="40" stroke="#38BDF8" stroke-width="8"/>
+    <circle cx="70" cy="70" r="18" fill="#FACC15"/>
+  </g>
+  <text x="312" y="232" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="800">Luma</text>
+  <text x="312" y="290" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">Vision &amp; Voice Accessibility Assistant for iPhone</text>
+  <text x="136" y="388" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500">High-contrast camera &amp; spoken guidance for Scene Narration, Label Reading, and Color Sensing.</text>
+  <g transform="translate(136, 444)">
+    <rect width="230" height="56" rx="16" fill="#FACC15"/>
+    <text x="115" y="36" text-anchor="middle" fill="#070B14" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">WCAG AAA Contrast</text>
+    <rect x="250" width="260" height="56" rx="16" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
+    <text x="380" y="36" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">Qwen2.5-VL + TTS</text>
+    <rect x="530" width="250" height="56" rx="16" fill="#111827" stroke="#334155" stroke-width="3"/>
+    <text x="655" y="36" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">iOS Standalone PWA</text>
+  </g>
+</svg>

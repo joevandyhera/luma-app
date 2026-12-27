@@ -8,6 +8,9 @@
 /.next/
 /out/
 
+# codegraph local index
+/.codegraph/
+
 # production
 /build
 

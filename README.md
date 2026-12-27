@@ -1,6 +1,11 @@
 # Luma — Vision & Voice Assistant for Low-Vision Users
 
+![Luma Social Preview Banner](./public/banner.svg)
+
 **Luma** is a mobile-first, high-contrast Progressive Web App (PWA) designed for iPhone to help people with low vision or visual impairments perceive their surroundings, read medicine labels/menus, and identify colors through clear spoken guidance.
+
+- **Live App (iPhone PWA):** https://luma-app-joevandyhera.vercel.app
+- **Interactive Showcase Deck:** https://luma-app-joevandyhera.vercel.app/showcase.html
 
 ## Key Features
 - **3 Accessibility-First Modes:**
@@ -16,13 +21,15 @@
   - Automatically falls back to live on-device pixel color & brightness sensing if `HF_TOKEN` is not yet configured.
 
 ## Try on iPhone (PWA)
-1. Open the deployed HTTPS Vercel URL in **Safari on iPhone**.
+1. Open **https://luma-app-joevandyhera.vercel.app** in **Safari on iPhone**.
 2. Tap **Share** → **Add to Home Screen**.
 3. Open **Luma** from your Home Screen and allow **Camera** access.
 
-## Setup Hugging Face AI Vision (Optional — Free Tier)
-1. Create a free fine-grained access token at [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) with **"Make calls to Inference Providers"** permission.
-2. Add `HF_TOKEN` in your Vercel Project Environment Variables (or local `.env.local`).
+## Quality & Testing
+```bash
+npm test
+npm run build
+```
 
 ## 7-Day Sprint Automation
 Automated daily sprint progress check-ins run via GitHub Actions (`.github/workflows/daily-progress.yml`) until **2027-01-03**.
