@@ -4,8 +4,8 @@
 
 **Luma** is a mobile-first, high-contrast Progressive Web App (PWA) designed for iPhone to help people with low vision or visual impairments perceive their surroundings, read medicine labels/menus, and identify colors through clear spoken guidance.
 
-- **Live App (iPhone PWA):** https://luma-app-joevandyhera.vercel.app
-- **Interactive Showcase Deck:** https://luma-app-joevandyhera.vercel.app/showcase.html
+- **Live App (iPhone PWA):** https://luma-app-murex.vercel.app
+- **Interactive Showcase Deck:** https://luma-app-murex.vercel.app/showcase.html
 
 ## Key Features
 - **3 Accessibility-First Modes:**
@@ -21,7 +21,7 @@
   - Automatically falls back to live on-device pixel color & brightness sensing if `HF_TOKEN` is not yet configured.
 
 ## Try on iPhone (PWA)
-1. Open **https://luma-app-joevandyhera.vercel.app** in **Safari on iPhone**.
+1. Open **https://luma-app-murex.vercel.app** in **Safari on iPhone**.
 2. Tap **Share** → **Add to Home Screen**.
 3. Open **Luma** from your Home Screen and allow **Camera** access.
 
